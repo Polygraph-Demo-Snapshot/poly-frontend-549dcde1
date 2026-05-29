@@ -2,6 +2,8 @@
 
 React frontend for the PolyShopping demo.
 
+Tested with Polygraph PR workflow.
+
 ## Requirements
 
 - Node.js 20+
